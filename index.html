@@ -1,0 +1,278 @@
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>CS面談 数値レポート 2026/8/1–8/22</title>
+<style>
+:root{--bg:#FBFBF9;--fg:#1D2126;--mut:#6B7280;--card:#FFF;--line:#EEEFEA;--h2line:#A8BBD2;
+--blue:#2F6FB5;--org:#C9762A;--grn:#3F8B54;--bad:#C0392B;--good:#2E7D4F;--bar:#5B8DC8;--bar2:#B9CEE6}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#14181C;--fg:#E6E9EC;--mut:#9AA4AE;--card:#1B2126;--line:#2A3037;--h2line:#4A657F;--bar:#4A79AE;--bar2:#2E4661;--good:#5FBF87;--bad:#E4756A}}
+:root[data-theme=dark]{--bg:#14181C;--fg:#E6E9EC;--mut:#9AA4AE;--card:#1B2126;--line:#2A3037;--h2line:#4A657F;--bar:#4A79AE;--bar2:#2E4661;--good:#5FBF87;--bad:#E4756A}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-size:13.5px;line-height:1.75;
+font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:26px 18px 70px}
+h1{font-size:1.6rem;margin:0 0 .3em;line-height:1.35}
+h2{font-size:1.08rem;margin:2.2em 0 .8em;padding-bottom:.4em;border-bottom:2px solid var(--h2line)}
+h3{font-size:.95rem;margin:1.5em 0 .5em}
+.sub{color:var(--mut);font-size:.82rem;margin-bottom:1.6em}
+.b{display:inline-block;padding:.3em .65em;font-size:.7rem;font-weight:700;border-radius:99px;color:#fff;
+vertical-align:baseline;position:relative;top:-.1em;margin:0 .55rem;white-space:nowrap;line-height:1}
+.br{background:var(--blue)}.bp{background:var(--org)}.ba{background:var(--grn)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.kpi .lab{font-size:.76rem;color:var(--mut);display:block;margin-bottom:.15em}
+.kpi .val{font-size:1.45rem;font-weight:800;letter-spacing:-.01em}
+.kpi .cmp{font-size:.76rem;color:var(--mut)}
+.good{color:var(--good);font-weight:700}.bad{color:var(--bad);font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:.82rem;margin:.5em 0}
+th,td{padding:.5em .5em;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{color:var(--mut);font-weight:600;font-size:.75rem;text-align:right}
+td.nm,th.nm{text-align:left;white-space:normal;min-width:150px}
+small{font-size:.88em;color:var(--mut)}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.fr{display:flex;align-items:center;gap:12px;margin:12px 0}
+.fl{width:52px;font-weight:800;font-size:.95rem;flex:none}
+.fb{flex:1;min-width:0;background:var(--bar2);border-radius:7px;overflow:hidden}
+.fbar{height:44px;background:var(--bar);color:#fff;font-weight:800;font-size:1rem;display:flex;align-items:center;
+justify-content:flex-end;padding-right:12px;border-radius:7px;min-width:44px}
+.fs{width:104px;flex:none;font-size:.78rem;color:var(--mut);text-align:left}
+.tag{display:inline-block;margin-left:.45em;padding:.15em .5em;border-radius:5px;font-size:.68rem;font-weight:700;color:#fff}
+.t1{background:#B5651D}.t2{background:#9E3B36}
+ul{padding-left:1.2em;margin:.4em 0}li{margin:.3em 0}
+.note{font-size:.8rem;color:var(--mut)}
+.pri{display:inline-block;background:var(--blue);color:#fff;border-radius:5px;padding:.1em .5em;font-size:.7rem;font-weight:700;margin-right:.5em}
+footer{margin-top:3em;padding-top:1em;border-top:1px solid var(--line);font-size:.76rem;color:var(--mut)}
+a{color:var(--blue)}
+.gl{display:block;text-align:center;background:var(--card);border:1px solid var(--h2line);border-radius:10px;
+padding:14px;margin-top:2em;font-weight:700;text-decoration:none}
+</style>
+<div class="wrap">
+<h1>CS面談 数値レポート</h1>
+<div class="sub">対象期間 <b>2026/8/1–8/22（土締め）</b>｜先週比 7/25–8/15｜先月比 7/1–7/22｜データ基準日 2026/8/23｜粒度 プロジェクト単位（16PJ）</div>
+
+<h2>0. この数字の読み方（凡例）</h2>
+<div class="card">
+<p><b>3つの「基準」を必ず区別します。</b>同じ「実施率」でも、どの日付を軸に数えたかで意味が変わります。基準をまたいだ割り算（例：実施日÷申込日）は誤診のもとなので使いません。</p>
+<ul>
+<li><span class="b br">【結果】</span><b>結果ベース</b>＝その期間に「起きた」件数。申込は申込日、実施は実施日で数える。<b>活動量・売上を見るときに使う。</b></li>
+<li><span class="b bp">【予定日】</span><b>予定日ベース</b>＝予約した人を追跡。予定日を軸に、その人の実施・キャンセル・成約をひも付ける。<b>実施率・キャンセル率・成約率の良し悪し判定はこれが主。</b>後から実施されれば数字が自己回復するので、打ち手の因果が追える。</li>
+<li><span class="b ba">【申込日】</span><b>申込日ベース</b>＝申込んだ人を追跡。<b>集客の量と申込→予約の歩留まりに使う。</b>直近の申込はまだ予約前なので低く出る。</li>
+</ul>
+<p class="note">※率のヘッドラインは<b>確定値（8/1–8/20＝基準日の3日手前で締め）</b>を採用。直近数日は「予定日が来たばかりで未実施」が分母に残り、不当に低く出るためです。</p>
+</div>
+
+<h2>1. サマリー（4行）</h2>
+<div class="card">
+<ul>
+<li><b>今月いちばんの問題は「率」ではなく「量」です。</b>予約 778件（前月同期865件、<span class="bad">▼10.1%</span>）、実施 569件（<span class="bad">▼7.5%</span>）、成約 158件（<span class="bad">▼7.1%</span>）。根拠：<span class="b br">【結果】</span>2026/8/1–8/22</li>
+<li><b>実施率はむしろ改善しました。</b>72.8%（前月同期 71.6%、<span class="good">+1.2pt</span>）。キャンセル率も 27.2%（前月同期 28.4%、<span class="good">▼1.2pt</span>）と改善。根拠：<span class="b bp">【予定日】</span>8/1–8/20（確定値）</li>
+<li><b>成約率はほぼ横ばい。</b>予定日ベース 25.2%（前月同期 26.4%、<span class="bad">▼1.2pt</span>）／結果ベース 27.8%（前月同期 27.6%、<span class="good">+0.1pt</span>）。全体としては崩れていませんが、<b>中身は特定PJに大きな穴</b>があります（§5）。根拠：<span class="b bp">【予定日】</span><span class="b br">【結果】</span></li>
+<li><b>集客（申込）は前月と同じ量。</b>申込 908件（前月905件、<span class="good">+0.3%</span>）、申込→予約 92.0%（前月93.3%）。<b>入口は詰まっていないのに、期間内に入った予定が1割減った</b>——ここが最大の論点です。根拠：<span class="b ba">【申込日】</span>2026/8/1–8/22</li>
+</ul>
+</div>
+
+<h2>2. ファネル（件数）<span class="b br">【結果】</span></h2>
+<div class="grid">
+<div class="card"><h3>今月 2026/8/1–8/22</h3><div class="fr"><div class="fl">申込</div><div class="fb"><div class="fbar" style="width:100.0%">908</div></div><div class="fs">—</div></div>
+<div class="fr"><div class="fl">予約</div><div class="fb"><div class="fbar" style="width:85.7%">778</div></div><div class="fs">実施率 73.1%</div></div>
+<div class="fr"><div class="fl">実施</div><div class="fb"><div class="fbar" style="width:62.7%">569</div></div><div class="fs">成約率 27.8%</div></div>
+<div class="fr"><div class="fl">成約</div><div class="fb"><div class="fbar" style="width:17.4%">158</div></div><div class="fs"></div></div></div>
+<div class="card"><h3>前月同日 7/1–7/22</h3><div class="fr"><div class="fl">申込</div><div class="fb"><div class="fbar" style="width:99.7%">905</div></div><div class="fs">—</div></div>
+<div class="fr"><div class="fl">予約</div><div class="fb"><div class="fbar" style="width:95.3%">865</div></div><div class="fs">実施率 71.1%</div></div>
+<div class="fr"><div class="fl">実施</div><div class="fb"><div class="fbar" style="width:67.7%">615</div></div><div class="fs">成約率 27.6%</div></div>
+<div class="fr"><div class="fl">成約</div><div class="fb"><div class="fbar" style="width:18.7%">170</div></div><div class="fs"></div></div></div>
+</div>
+<p class="note">申込は<span class="b ba">【申込日】</span>（申込日を軸に集計）。予約・実施・成約は<span class="b br">【結果】</span>。棒の長さは今月の申込件数を100%とした相対幅です。</p>
+
+<h2>3. 率の比較（確定値ヘッドライン）<span class="b bp">【予定日】</span></h2>
+<div class="grid">
+<div class="card kpi"><span class="lab">実施率（実施÷予約）</span><span class="val">72.8%</span>
+<span class="cmp">前月同期 71.6% → <span class="good">+1.2pt</span><br>先週比 70.9% → <span class="good">+1.9pt</span></span></div>
+<div class="card kpi"><span class="lab">キャンセル率（ｷｬﾝ÷予約）</span><span class="val">27.2%</span>
+<span class="cmp">前月同期 28.4% → <span class="good">▼1.2pt</span><br>先週比 29.1% → <span class="good">▼1.9pt</span></span></div>
+<div class="card kpi"><span class="lab">成約率（成約÷実施）</span><span class="val">25.2%</span>
+<span class="cmp">前月同期 26.4% → <span class="bad">▼1.2pt</span><br>先週比 26.4% → <span class="bad">▼1.2pt</span></span></div>
+</div>
+<p class="note">暫定（2026/8/1–8/22フル）：実施率 73.0%／キャンセル率 26.9%／成約率 24.5%。保留（予約済みで未実施・未キャンセル）1件が分母に残り、成約待ちもあるため確定値と多少ずれます。</p>
+
+<h3>成約率は2つの基準を並べて見る</h3>
+<div class="scroll"><table>
+<tr><th class="nm">基準</th><th>実施</th><th>成約</th><th>成約率</th><th>前月同期</th><th>差</th></tr>
+<tr><td class="nm"><span class="b br">【結果】</span>結果ベース（成約/実施・2026/8/1–8/22）</td><td>569</td><td>158</td><td><b>27.8%</b></td><td>27.6%</td><td><span class="good">+0.1pt</span></td></tr>
+<tr><td class="nm"><span class="b bp">【予定日】</span>予定日ベース（確定・8/1–8/20）</td><td>508</td><td>128</td><td><b>25.2%</b></td><td>26.4%</td><td><span class="bad">▼1.2pt</span></td></tr>
+</table></div>
+<p class="note">2基準で向きが分かれますが、いずれも変化は1pt前後で<b>全体のクロージング力は前月並み</b>と読むのが妥当です。先月レポートで「出口が穴」と診断した状態からは<b>下げ止まり</b>ています。ただし平均が横ばいなだけで、PJ別・メンバー別では大きな差が出ています（§5・§6）。</p>
+
+<h3>週次（日曜始まりの完全週2本）<span class="b br">【結果】</span></h3>
+<div class="scroll"><table>
+<tr><th class="nm">週</th><th>予約</th><th>実施</th><th>成約</th><th>実施率</th><th>成約率</th></tr>
+<tr><td class="nm">先週 8/16–8/22</td><td>305</td><td>234</td><td>71</td><td><b>76.7%</b></td><td><b>30.3%</b></td></tr>
+<tr><td class="nm">先々週 8/9–8/15</td><td>229</td><td>163</td><td>48</td><td>71.2%</td><td>29.4%</td></tr>
+</table></div>
+<p class="note">直近週は実施率 71.2% → <b>76.7%</b>、成約率 29.4% → <b>30.3%</b> と<span class="good">どちらも改善</span>。予約数も 229→305件と戻しており、<b>月後半にかけて持ち直している</b>のが今月の良い材料です。</p>
+
+<h2>4. 切り分け：全体平均を鵜呑みにしない</h2>
+<div class="card">
+<p><b>「量が減った」の中身。</b>申込は<span class="good">+0.3%</span>と完全に横ばい、申込→予約も92.0%（前月93.3%）でほぼ変わりません。にもかかわらず予定日ベースの予約は<span class="bad">▼10.1%</span>。つまり<b>集客が細ったのではなく、一部PJで「予定が入る量」だけが落ちた</b>形です。</p>
+<ul>
+<li><b>予約が大きく減ったPJ：</b>You Voice Academy 151→107（▼29%）、Digital Creators Academy 132→103（▼22%）、ミニフランチャイズ本部構築プログラム 77→59（▼23%）、Neo Snack Academy 34→18（▼47%）、ふるさとプロテュース実践塾 53→43（▼19%）</li>
+<li><b>増えたPJ：</b>Graphic Artist Guild 27→41（+52%）、ポケットアニメマスタークラス 56→68（+21%）、ARTISTORY LABS 202→220（+9%）</li>
+<li><b>新規・小規模：</b>AI Agent BUILD（予約2件）、Coオンラインプロモーション（1→7件）。母数が小さいため率では判定しません。</li>
+<li><b>減少分の内訳：</b>全体▼87件のうち、上位3PJ（YVA・DCA・ミニFC）だけで▼91件。<b>この3つを戻せば全体の量は回復します。</b></li>
+</ul>
+</div>
+
+<h2>5. プロジェクト別ランキング</h2>
+<div class="scroll"><table>
+<tr><th class="nm">プロジェクト</th><th>申込<span class="b ba">【申込日】</span></th><th>予約</th><th>実施</th><th>実施率<span class="b bp">【予定日】</span></th><th>ｷｬﾝ率</th><th>成約</th><th>成約率<span class="b bp">【予定日】</span></th><th>成約率<span class="b br">【結果】</span></th></tr>
+<tr><td class='nm'>ARTISTORY LABS</td><td>229<small> <span class="good">+12.8%</span></small></td><td>220</td><td>173</td><td><b>78.6%</b><small> <span class="bad">▼1.1pt</span></small></td><td>21.4%</td><td>52</td><td><b>30.1%</b><small> <span class="good">+4.0pt</span></small></td><td>31.8%</td></tr><tr><td class='nm'>You Voice Academy<span class="tag t1">実施率&lt;70%</span><span class="tag t2">成約率&lt;25%</span></td><td>131<small> <span class="bad">▼18.6%</span></small></td><td>107</td><td>61</td><td><b>57.0%</b><small> <span class="good">+0.1pt</span></small></td><td>43.0%</td><td>8</td><td><b>13.1%</b><small> <span class="bad">▼14.8pt</span></small></td><td>18.0%</td></tr><tr><td class='nm'>Digital Creators Academy<span class="tag t1">実施率&lt;70%</span></td><td>122<small> <span class="bad">▼1.6%</span></small></td><td>103</td><td>60</td><td><b>58.3%</b><small> <span class="bad">▼4.6pt</span></small></td><td>41.7%</td><td>22</td><td><b>36.7%</b><small> <span class="good">+6.5pt</span></small></td><td>38.3%</td></tr><tr><td class='nm'>ポケットアニメマスタークラス<span class="tag t2">成約率&lt;25%</span></td><td>63<small> <span class="good">+23.5%</span></small></td><td>68</td><td>55</td><td><b>80.9%</b><small> <span class="good">+4.1pt</span></small></td><td>19.1%</td><td>13</td><td><b>23.6%</b><small> <span class="bad">▼1.9pt</span></small></td><td>23.6%</td></tr><tr><td class='nm'>ミニフランチャイズ本部構築プログラム<span class="tag t2">成約率&lt;25%</span></td><td>62<small> <span class="bad">▼10.1%</span></small></td><td>59</td><td>51</td><td><b>86.4%</b><small> <span class="good">+7.2pt</span></small></td><td>13.6%</td><td>2</td><td><b>3.9%</b><small> <span class="bad">▼9.2pt</span></small></td><td>5.9%</td></tr><tr><td class='nm'>ライバーマネジメントスクール<span class="tag t1">実施率&lt;70%</span><span class="tag t2">成約率&lt;25%</span></td><td>82<small> <span class="good">+12.3%</span></small></td><td>52</td><td>34</td><td><b>65.4%</b><small> <span class="good">+6.7pt</span></small></td><td>32.7%</td><td>8</td><td><b>23.5%</b><small> <span class="bad">▼8.9pt</span></small></td><td>35.3%</td></tr><tr><td class='nm'>ふるさとプロテュース実践塾</td><td>47<small> <span class="bad">▼6.0%</span></small></td><td>43</td><td>34</td><td><b>79.1%</b><small> <span class="bad">▼9.6pt</span></small></td><td>20.9%</td><td>9</td><td><b>26.5%</b><small> <span class="good">+7.3pt</span></small></td><td>29.4%</td></tr><tr><td class='nm'>Graphic Artist Guild</td><td>48<small> <span class="good">+65.5%</span></small></td><td>41</td><td>34</td><td><b>82.9%</b><small> <span class="bad">▼2.3pt</span></small></td><td>17.1%</td><td>13</td><td><b>38.2%</b><small> <span class="bad">▼0.9pt</span></small></td><td>37.1%</td></tr><tr><td class='nm'>メイクアップバストスクール<span class="tag t2">成約率&lt;25%</span></td><td>28<small> <span class="good">+7.7%</span></small></td><td>24</td><td>19</td><td><b>79.2%</b><small> <span class="good">+1.9pt</span></small></td><td>20.8%</td><td>4</td><td><b>21.1%</b><small> <span class="bad">▼43.7pt</span></small></td><td>26.3%</td></tr><tr><td class='nm'>M.F.U<span class="tag t1">実施率&lt;70%</span><span class="tag t2">成約率&lt;25%</span></td><td>20<small> <span class="good">+42.9%</span></small></td><td>18</td><td>11</td><td><b>61.1%</b><small> <span class="good">+14.4pt</span></small></td><td>38.9%</td><td>1</td><td><b>9.1%</b><small> <span class="bad">▼5.2pt</span></small></td><td>9.1%</td></tr><tr><td class='nm'>Neo Snack Academy<span class="tag t2">成約率&lt;25%</span></td><td>20<small> <span class="bad">▼28.6%</span></small></td><td>18</td><td>14</td><td><b>77.8%</b><small> <span class="good">+1.3pt</span></small></td><td>22.2%</td><td>1</td><td><b>7.1%</b><small> <span class="bad">▼15.9pt</span></small></td><td>7.1%</td></tr><tr><td class='nm'>ショート動画ブートキャンプ</td><td>14<small> <span class="bad">▼53.3%</span></small></td><td>7</td><td>6</td><td><b>85.7%</b><small> <span class="good">+22.1pt</span></small></td><td>14.3%</td><td>2</td><td><b>33.3%</b><small> <span class="good">+33.3pt</span></small></td><td>83.3%</td></tr><tr><td class='nm'>Coオンラインプロモーション<span class="tag t2">成約率&lt;25%</span></td><td>21<small> <span class="">—</span></small></td><td>7</td><td>6</td><td><b>85.7%</b><small> <span class="bad">▼14.3pt</span></small></td><td>14.3%</td><td>1</td><td><b>16.7%</b><small> <span class="good">+16.7pt</span></small></td><td>16.7%</td></tr><tr><td class='nm'>サイエンスセールスカレッジ</td><td>8<small> <span class="bad">▼46.7%</span></small></td><td>5</td><td>4</td><td><b>80.0%</b><small> <span class="good">+8.6pt</span></small></td><td>20.0%</td><td>2</td><td><b>50.0%</b><small> <span class="good">+10.0pt</span></small></td><td>50.0%</td></tr><tr><td class='nm'>ひとり広報アカデミー</td><td>9<small> <span class="bad">▼60.9%</span></small></td><td>4</td><td>4</td><td><b>100.0%</b><small> <span class="good">+0.0pt</span></small></td><td>0.0%</td><td>1</td><td><b>25.0%</b><small> <span class="good">+0.0pt</span></small></td><td>75.0%</td></tr><tr><td class='nm'>AI Agent BUILD<span class="tag t2">成約率&lt;25%</span></td><td>3<small> <span class="">—</span></small></td><td>2</td><td>2</td><td><b>100.0%</b><small> <span class="">—</span></small></td><td>0.0%</td><td>0</td><td><b>0.0%</b><small> <span class="">—</span></small></td><td>0.0%</td></tr>
+</table></div>
+<p class="note">実施率・キャンセル率・成約率は<span class="b bp">【予定日】</span>2026/8/1–8/22、右端のみ<span class="b br">【結果】</span>。小さい数字は前月同期（7/1–7/22）との差。母数が10件未満のPJは率が大きく振れるため、判定材料にしないでください。</p>
+
+<h3>低数値PJ（実施率&lt;70% または 成約率&lt;25%）と原因の見立て</h3>
+<div class="card">
+<ul>
+<li><b>You Voice Academy</b>（予約107＝全体2位）実施率 57.0%（前月57.0%）・成約率 13.1%（前月27.9%、<span class="bad">▼14.8pt</span>）・キャンセル率 43.0%＝<b>全PJ最悪</b>。量も▼29%。<b>今月の全体成約率を最も押し下げているのはここ</b>（実施61件で成約8件）。実施LTは2.6日と短く「熱が冷めた」では説明できないため、<b>予約後の離脱対策と面談の中身の両方</b>が要る。</li>
+<li><b>Digital Creators Academy</b>（予約103）実施率 58.3%（前月62.9%）・キャンセル率 41.7%。予約の4割超が実施に至らない。<b>ただし成約率は 36.7%（前月30.1%）と改善しており、決定力ではなく「会えていない」ことだけが課題</b>。</li>
+<li><b>ミニフランチャイズ本部構築プログラム</b>（実施51）成約率 3.9%（前月13.1%）。<b>実施率86.4%＝全PJ最高なのに成約2件</b>。しかも成約LT 15.0日と突出して長い。会えているのに決まらない＝原因は面談の中身と検討期間の長さに限定される。<b>2ヶ月連続で最重要の要改善PJ。</b></li>
+<li><b>Neo Snack Academy</b>（実施14）成約率 7.1%（前月23.1%）。量も▼47%と半減。母数は小さいが2ヶ月連続で低位。</li>
+<li><b>M.F.U</b>（予約18）実施率 61.1%・成約率 9.1%。実施率は前月46.7%から改善したが依然低い。母数小のため継続監視。</li>
+<li><b>ポケットアニメマスタークラス</b>（実施55）成約率 23.6%（前月25.6%）。実施率80.9%は高く量も+21%。<b>あと少しで25%ラインに乗る</b>ため、伸びしろが大きい。</li>
+<li><b>ライバーマネジメントスクール</b>（予約52）実施率 65.4%（前月58.7%と改善）・成約率 23.5%。<b>実施LT 5.0日＝全PJ最長</b>で、実施率の低さと整合する。</li>
+</ul>
+</div>
+
+<h3>母数が大きくインパクトの大きいPJ（全体の牽引役）</h3>
+<div class="card">
+<ul>
+<li><b>ARTISTORY LABS</b>（予約220＝全体の28%）実施率 78.6%・成約率 30.1%（前月26.1%、<span class="good">+4.0pt</span>）。<b>量・率とも今月の柱</b>。成約52件は全体の3分の1。</li>
+<li><b>Graphic Artist Guild</b>（予約41、+52%）実施率 82.9%・成約率 38.2%。<b>量が最も伸び、率も高水準</b>。ここで何が効いたのかを他PJへ展開したい。</li>
+<li><b>ふるさとプロテュース実践塾</b>（実施34）成約率 26.5%（前月19.1%、<span class="good">+7.3pt</span>）と改善。ただし実施率は79.1%（前月88.7%）と落ちた。</li>
+</ul>
+</div>
+
+<h2>6. メンバー別<span class="b bp">【予定日】</span><span class="b br">【結果】</span></h2>
+<div class="scroll"><table>
+<tr><th class="nm">メンバー</th><th>予約<span class="b bp">【予定日】</span></th><th>実施率<span class="b bp">【予定日】</span></th><th>実施<span class="b br">【結果】</span></th><th>成約</th><th>成約率 8月</th><th>7月</th><th>6月</th></tr>
+<tr><td class='nm'>加藤 建志</td><td>94</td><td>80.9%</td><td>76</td><td>12</td><td><b>15.8%</b><small> <span class="bad">▼4.9pt</span></small></td><td>20.7%<small> (92)</small></td><td>21.7%<small> (69)</small></td></tr><tr><td class='nm'>角 忠憲</td><td>107</td><td>68.2%</td><td>73</td><td>28</td><td><b>38.4%</b><small> <span class="good">+9.2pt</span></small></td><td>29.1%<small> (79)</small></td><td>18.8%<small> (69)</small></td></tr><tr><td class='nm'>林 正二</td><td>68</td><td>76.5%</td><td>52</td><td>13</td><td><b>25.0%</b><small> <span class="bad">▼7.6pt</span></small></td><td>32.6%<small> (46)</small></td><td>27.6%<small> (58)</small></td></tr><tr><td class='nm'>澤畠 英里</td><td>46</td><td>80.4%</td><td>37</td><td>15</td><td><b>40.5%</b><small> <span class="">—</span></small></td><td>—%<small> (0)</small></td><td>—%<small> (0)</small></td></tr><tr><td class='nm'>渡邉 巧巳</td><td>43</td><td>72.1%</td><td>31</td><td>10</td><td><b>32.3%</b><small> <span class="good">+10.0pt</span></small></td><td>22.2%<small> (36)</small></td><td>52.0%<small> (25)</small></td></tr><tr><td class='nm'>加藤 寿理</td><td>37</td><td>83.8%</td><td>31</td><td>7</td><td><b>22.6%</b><small> <span class="bad">▼25.2pt</span></small></td><td>47.8%<small> (23)</small></td><td>—%<small> (0)</small></td></tr><tr><td class='nm'>上原 大祐</td><td>36</td><td>80.6%</td><td>29</td><td>12</td><td><b>41.4%</b><small> <span class="bad">▼14.9pt</span></small></td><td>56.2%<small> (16)</small></td><td>37.7%<small> (61)</small></td></tr><tr><td class='nm'>植津 陽香</td><td>23</td><td>82.6%</td><td>19</td><td>5</td><td><b>26.3%</b><small> <span class="bad">▼28.2pt</span></small></td><td>54.5%<small> (11)</small></td><td>28.0%<small> (25)</small></td></tr><tr><td class='nm'>伊藤 はるか</td><td>21</td><td>85.7%</td><td>18</td><td>5</td><td><b>27.8%</b><small> <span class="good">+0.9pt</span></small></td><td>26.9%<small> (26)</small></td><td>29.0%<small> (31)</small></td></tr><tr><td class='nm'>山本 菜摘</td><td>28</td><td>64.3%</td><td>18</td><td>7</td><td><b>38.9%</b><small> <span class="good">+16.7pt</span></small></td><td>22.2%<small> (27)</small></td><td>18.8%<small> (16)</small></td></tr><tr><td class='nm'>奥野 裕大</td><td>22</td><td>72.7%</td><td>16</td><td>6</td><td><b>37.5%</b><small> <span class="good">+8.3pt</span></small></td><td>29.2%<small> (24)</small></td><td>—%<small> (0)</small></td></tr><tr><td class='nm'>朝倉 由香</td><td>16</td><td>100.0%</td><td>16</td><td>3</td><td><b>18.8%</b><small> <span class="bad">▼12.0pt</span></small></td><td>30.8%<small> (13)</small></td><td>30.8%<small> (13)</small></td></tr><tr><td class='nm'>佐藤 友里</td><td>24</td><td>62.5%</td><td>15</td><td>3</td><td><b>20.0%</b><small> <span class="good">+8.9pt</span></small></td><td>11.1%<small> (9)</small></td><td>63.6%<small> (11)</small></td></tr><tr><td class='nm'>佐藤 龍哉</td><td>25</td><td>52.0%</td><td>13</td><td>4</td><td><b>30.8%</b><small> <span class="bad">▼8.1pt</span></small></td><td>38.9%<small> (18)</small></td><td>30.8%<small> (13)</small></td></tr><tr><td class='nm'>橋本 淳志</td><td>13</td><td>92.3%</td><td>12</td><td>5</td><td><b>41.7%</b><small> <span class="good">+15.0pt</span></small></td><td>26.7%<small> (15)</small></td><td>24.1%<small> (29)</small></td></tr><tr><td class='nm'>水野 達也</td><td>23</td><td>52.2%</td><td>12</td><td>5</td><td><b>41.7%</b><small> <span class="good">+35.8pt</span></small></td><td>5.9%<small> (17)</small></td><td>64.7%<small> (17)</small></td></tr><tr><td class='nm'>三浦 基誠</td><td>13</td><td>76.9%</td><td>10</td><td>1</td><td><b>10.0%</b><small> <span class="bad">▼5.4pt</span></small></td><td>15.4%<small> (13)</small></td><td>25.0%<small> (4)</small></td></tr><tr><td class='nm'>藤井 優輔</td><td>15</td><td>60.0%</td><td>9</td><td>0</td><td><b>0.0%</b><small> <span class="bad">▼33.3pt</span></small></td><td>33.3%<small> (9)</small></td><td>25.0%<small> (8)</small></td></tr><tr><td class='nm'>尾髙 亮太</td><td>10</td><td>80.0%</td><td>8</td><td>1</td><td><b>12.5%</b><small> <span class="">—</span></small></td><td>—%<small> (0)</small></td><td>—%<small> (0)</small></td></tr><tr><td class='nm'>米林 大貴</td><td>8</td><td>87.5%</td><td>7</td><td>1</td><td><b>14.3%</b><small> <span class="bad">▼5.7pt</span></small></td><td>20.0%<small> (15)</small></td><td>11.1%<small> (27)</small></td></tr><tr><td class='nm'>上原 祐樹</td><td>9</td><td>77.8%</td><td>7</td><td>0</td><td><b>0.0%</b><small> <span class="good">+0.0pt</span></small></td><td>0.0%<small> (5)</small></td><td>66.7%<small> (3)</small></td></tr><tr><td class='nm'>瀧田 章子</td><td>16</td><td>37.5%</td><td>6</td><td>1</td><td><b>16.7%</b><small> <span class="bad">▼29.2pt</span></small></td><td>45.8%<small> (24)</small></td><td>20.7%<small> (29)</small></td></tr><tr><td class='nm'>前村 英樹</td><td>13</td><td>46.2%</td><td>6</td><td>0</td><td><b>0.0%</b><small> <span class="bad">▼16.7pt</span></small></td><td>16.7%<small> (6)</small></td><td>0.0%<small> (1)</small></td></tr><tr><td class='nm'>竹本 裕也</td><td>6</td><td>83.3%</td><td>5</td><td>2</td><td><b>40.0%</b><small> <span class="good">+2.5pt</span></small></td><td>37.5%<small> (8)</small></td><td>11.1%<small> (9)</small></td></tr><tr><td class='nm'>若松 幹根</td><td>9</td><td>55.6%</td><td>5</td><td>1</td><td><b>20.0%</b><small> <span class="good">+7.5pt</span></small></td><td>12.5%<small> (8)</small></td><td>75.0%<small> (4)</small></td></tr><tr><td class='nm'>篠原 幸江</td><td>5</td><td>100.0%</td><td>5</td><td>1</td><td><b>20.0%</b><small> <span class="good">+1.2pt</span></small></td><td>18.8%<small> (16)</small></td><td>26.1%<small> (23)</small></td></tr><tr><td class='nm'>西平 寿弘</td><td>6</td><td>83.3%</td><td>5</td><td>1</td><td><b>20.0%</b><small> <span class="good">+20.0pt</span></small></td><td>0.0%<small> (4)</small></td><td>0.0%<small> (1)</small></td></tr><tr><td class='nm'>後藤 聖吾</td><td>4</td><td>100.0%</td><td>4</td><td>1</td><td><b>25.0%</b><small> <span class="good">+0.0pt</span></small></td><td>25.0%<small> (4)</small></td><td>0.0%<small> (5)</small></td></tr><tr><td class='nm'>鈴木 樹美香</td><td>5</td><td>80.0%</td><td>4</td><td>4</td><td><b>100.0%</b><small> <span class="good">+72.0pt</span></small></td><td>28.0%<small> (25)</small></td><td>40.0%<small> (25)</small></td></tr><tr><td class='nm'>尾崎 圭輔</td><td>7</td><td>57.1%</td><td>4</td><td>0</td><td><b>0.0%</b><small> <span class="bad">▼33.3pt</span></small></td><td>33.3%<small> (3)</small></td><td>—%<small> (0)</small></td></tr><tr><td class='nm'>中田 龍弥</td><td>4</td><td>75.0%</td><td>3</td><td>1</td><td><b>33.3%</b><small> <span class="">—</span></small></td><td>—%<small> (0)</small></td><td>—%<small> (0)</small></td></tr><tr><td class='nm'>池本 純</td><td>3</td><td>100.0%</td><td>3</td><td>1</td><td><b>33.3%</b><small> <span class="good">+0.0pt</span></small></td><td>33.3%<small> (3)</small></td><td>25.0%<small> (4)</small></td></tr><tr><td class='nm'>白土 祐樹</td><td>8</td><td>37.5%</td><td>3</td><td>1</td><td><b>33.3%</b><small> <span class="">—</span></small></td><td>—%<small> (0)</small></td><td>—%<small> (0)</small></td></tr><tr><td class='nm'>今村 優太</td><td>4</td><td>75.0%</td><td>3</td><td>0</td><td><b>0.0%</b><small> <span class="">—</span></small></td><td>—%<small> (0)</small></td><td>33.3%<small> (3)</small></td></tr><tr><td class='nm'>大石 恵</td><td>1</td><td>100.0%</td><td>1</td><td>0</td><td><b>0.0%</b><small> <span class="bad">▼13.3pt</span></small></td><td>13.3%<small> (15)</small></td><td>0.0%<small> (4)</small></td></tr><tr><td class='nm'>松崎 行</td><td>0</td><td>—%</td><td>1</td><td>1</td><td><b>100.0%</b><small> <span class="">—</span></small></td><td>—%<small> (0)</small></td><td>0.0%<small> (1)</small></td></tr><tr><td class='nm'>武藤 佑綺</td><td>1</td><td>100.0%</td><td>1</td><td>0</td><td><b>0.0%</b><small> <span class="">—</span></small></td><td>—%<small> (0)</small></td><td>—%<small> (0)</small></td></tr><tr><td class='nm'>木川 雅貴</td><td>1</td><td>100.0%</td><td>1</td><td>0</td><td><b>0.0%</b><small> <span class="">—</span></small></td><td>—%<small> (0)</small></td><td>0.0%<small> (3)</small></td></tr>
+</table></div>
+<p class="note">8月＝8/1–8/22、7月＝7/1–7/22、6月＝6/1–6/22（すべて同日数）。括弧内は実施件数＝母数。<b>母数15件未満は率で評価しません。</b></p>
+
+<h3>好事例（安定して高い）</h3>
+<ul>
+<li><b>角 忠憲</b> 成約率 38.4%（7月29.1%／6月18.8%）実施73件＝全体2位。<b>3ヶ月連続で上昇し、量と率を両立</b>。今月の全体を支えた最大の要因。トークの型を横展開する第一候補。<span class="note">※ただし実施率は79.8%→68.2%（<span class="bad">▼11.6pt</span>）と落ちており、予約107件＝全体最多だけに、ここを戻せば成約数はさらに伸びます。</span></li>
+<li><b>澤畠 英里</b> 40.5%（実施37件）。今月から本格稼働で<b>いきなり全体平均の1.5倍</b>、実施率80.4%も高い。立ち上がりの良さの理由をヒアリングして共有したい。</li>
+<li><b>上原 大祐</b> 41.4%（7月56.2%／6月37.7%）実施29件。実施率80.6%。母数は中規模ながら3ヶ月とも高位を維持。</li>
+<li><b>山本 菜摘</b> 38.9%（7月22.2%／6月18.8%）。<b>3ヶ月で右肩上がり</b>。実施率64.3%が課題だが決定力は明確に伸びている。</li>
+<li><b>奥野 裕大</b> 37.5%（7月29.2%）実施16件。順調に改善。</li>
+</ul>
+
+<h3>今月急落・即ケアが必要</h3>
+<ul>
+<li><b>植津 陽香</b> 54.5%（7月）→ 26.3%（8月）<span class="bad">▼28.2pt</span>。実施19件。<b>下げ幅が最大。</b>まず面談録画の確認から。</li>
+<li><b>加藤 寿理</b> 47.8% → 22.6%<span class="bad">▼25.2pt</span>。実施31件と母数十分で、2ヶ月連続の観測。<b>最優先で同席レビュー。</b></li>
+<li><b>林 正二</b> 32.6% → 25.0%<span class="bad">▼7.6pt</span>。実施52件＝全体3位の量があるため、<b>下げ幅は中程度でも全体への影響は大きい</b>（前月水準なら成約+4件相当）。</li>
+<li><b>朝倉 由香</b> 30.8% → 18.8%<span class="bad">▼12.0pt</span>（実施16件）。実施率は100%と会えてはいるので、課題はクロージングに限定。</li>
+<li><b>渡邉 巧巳</b> は成約率22.2%→32.3%と<span class="good">改善</span>した一方、実施率が85.7%→72.1%（<span class="bad">▼13.6pt</span>）と落ちています。ケアの方向が他と違う点に注意。</li>
+</ul>
+
+<h3>継続的に低い（外す検討ではなく、まず支援）</h3>
+<ul>
+<li><b>加藤 建志</b> 6月21.7% → 7月20.7% → 8月15.8%と<b>3ヶ月連続で低下</b>。しかも実施76件＝<b>全体最多</b>。この1人の改善が全体成約率に最も効きます（25%まで戻れば月+7件相当）。実施率80.9%と会えてはいるので、課題はクロージングに限定。<b>最優先の支援対象。</b></li>
+<li><b>佐藤 友里</b> 6月63.6% → 7月11.1% → 8月20.0%（実施15件）。振れ幅が大きく、実施率も62.5%と低い。母数が15件に達したところなので、まず事実確認から。</li>
+<li><b>三浦 基誠</b> 15.4%→10.0%（実施10件）、<b>前村 英樹</b> 16.7%→0.0%（実施6件）、<b>上原 祐樹</b> 0.0%（2ヶ月連続・実施7件）。いずれも<b>母数が15件未満なので率での断定は避け</b>、面談録画の確認を先に行う。</li>
+</ul>
+
+<h3>実施率が低いメンバー（予約は取れているが会えていない）</h3>
+<ul>
+<li><b>佐藤 龍哉</b> 52.0%（予約25・キャンセル率48.0%）／<b>水野 達也</b> 52.2%（予約23・47.8%）／<b>佐藤 友里</b> 62.5%（予約24）／<b>山本 菜摘</b> 64.3%（予約28）／<b>角 忠憲</b> 68.2%（予約107・前月79.8%）。
+リマインドの実施有無・予約枠の時間帯を確認。<b>成約率とは別問題</b>として切り分けます。角 忠憲は母数が突出して大きいため、ここの11.6pt低下だけで全体実施率を約1.5pt押し下げています。</li>
+</ul>
+
+<h2>7. リードタイム分析</h2>
+<div class="grid">
+<div class="card kpi"><span class="lab">実施LT（申込→実施）<span class="b br">【結果】</span></span><span class="val">3.4日</span>
+<span class="cmp">前月 3.8日 → <span class="good">▼0.3日</span>（短縮＝改善）<br>n=569</span></div>
+<div class="card kpi"><span class="lab">成約LT（実施→成約）<span class="b br">【結果】</span></span><span class="val">5.1日</span>
+<span class="cmp">前月 6.9日 → <span class="good">▼1.8日</span><br>n=158</span></div>
+</div>
+<div class="card">
+<p><b>MECEに切ると：</b>LTは「短い×実施率高い」「短い×低い」「長い×高い」「長い×低い」の4象限で意味が変わります。今月は<b>実施LT・成約LTがそろって短縮し、実施率も改善</b>しました。象限で並べると次のとおりです（<span class="b bp">【予定日】</span>2026/8/1–8/22、予約10件以上）。</p>
+<div class="scroll"><table>
+<tr><th class="nm">象限</th><th class="nm">該当PJ</th><th class="nm">読み方と打ち手</th></tr>
+<tr><td class="nm">長いLT × 低い実施率</td><td class="nm">ライバーマネジメントスクール（LT5.0日・実施率65.4%）／M.F.U（4.7日・61.1%）</td><td class="nm"><b>LTが原因の可能性が高い。</b>申込から面談までの日数を詰める（枠の増設・前倒し提案）</td></tr>
+<tr><td class="nm">長いLT × 高い実施率</td><td class="nm">Graphic Artist Guild（4.5日・82.9%）／ミニFC（4.5日・86.4%）</td><td class="nm">LTは問題にならない。<b>ミニFCは成約LT15.0日</b>＝検討が長引くタイプで、決裁プロセスの短縮が論点</td></tr>
+<tr><td class="nm">短いLT × 低い実施率</td><td class="nm">You Voice Academy（2.6日・57.0%）／Digital Creators Academy（3.2日・58.3%）</td><td class="nm"><b>LTでは説明できない離脱。</b>リマインド運用・申込者の温度感・枠の時間帯を疑う</td></tr>
+<tr><td class="nm">短いLT × 高い実施率</td><td class="nm">ARTISTORY LABS（2.8日・78.6%）／ポケアニ（3.0日・80.9%）／メイクアップ（2.4日・79.2%）</td><td class="nm">理想形。<b>この運用を他PJの標準にする</b></td></tr>
+</table></div>
+<ul>
+<li><b>「面談まで待たせて熱が冷めた」説は全体では否定されます。</b>LTは短縮しているのに実施率は改善しているためです。根拠：<span class="b br">【結果】</span>2026/8/1–8/22</li>
+<li>ただし<b>ライバー・M.F.Uの2PJだけはLTが長く実施率も低い</b>ため、この2つに限ってLT短縮が直接効く打ち手になります。</li>
+<li>成約LTが 6.9日 → 5.1日 に短縮したのは<b>決断が早くなった</b>サイン。ミニFCの15.0日だけが逆行しています。</li>
+</ul>
+<p class="note">※<span class="b bp">【予定日】</span>の成約LTは今月2.1日と極端に短く出ますが、これは「まだ成約していない人が計上されない」打ち切りバイアスです。実勢の比較には<span class="b br">【結果】</span>のLTを使ってください。</p>
+</div>
+
+<h2>8. 現状診断（MECE：どこに穴があるか）</h2>
+<div class="scroll"><table>
+<tr><th class="nm">段階</th><th class="nm">今月</th><th class="nm">前月同期</th><th class="nm">判定</th></tr>
+<tr><td class="nm">① 集客（申込）<span class="b ba">【申込日】</span></td><td class="nm">908件</td><td class="nm">905件</td><td class="nm">横ばい（<span class="good">+0.3%</span>）＝<b>穴ではない</b></td></tr>
+<tr><td class="nm">② 申込→予約<span class="b ba">【申込日】</span></td><td class="nm">92.0%</td><td class="nm">93.3%</td><td class="nm">ほぼ横ばい＝<b>穴ではない</b></td></tr>
+<tr><td class="nm">③ 予約→実施<span class="b bp">【予定日】</span></td><td class="nm">72.8%</td><td class="nm">71.6%</td><td class="nm"><span class="good">改善</span>（<span class="good">+1.2pt</span>）。ただし<b>PJ間格差が大</b>（DCA 58% / ミニFC 86%）</td></tr>
+<tr><td class="nm">④ 実施→成約<span class="b bp">【予定日】</span></td><td class="nm">25.2%</td><td class="nm">26.4%</td><td class="nm">ほぼ横ばい（<span class="bad">▼1.2pt</span>）。<b>平均は保てているが、YVA 13% / ミニFC 4%が突出して低い</b></td></tr>
+<tr><td class="nm">⑤ 面談の量（予約件数）<span class="b br">【結果】</span></td><td class="nm">778件</td><td class="nm">865件</td><td class="nm"><b class="bad">ここが今月の穴</b>（<span class="bad">▼10.1%</span>）</td></tr>
+</table></div>
+<p>結論：<b>率はすべて前月並みか改善。落ちたのは「面談の量」</b>で、しかもその減少は上位3PJ（You Voice Academy・Digital Creators Academy・ミニフランチャイズ）にほぼ全量が集中しています。加えて④の内訳では、この同じ3PJのうち2つ（YVA・ミニFC）が成約率でも最低水準。<b>つまり「同じ3つのPJ」を立て直せば、量と率の両方が同時に戻ります。</b></p>
+
+<h2>9. 対策案（優先度順）</h2>
+<div class="card">
+<p><span class="pri">優先度1</span><b>You Voice Academy の立て直し（量・実施率・成約率の三重苦）</b><br>
+予約107件＝全体2位の規模で、キャンセル率43.0%＝最悪、成約率13.1%（前月27.9%から<span class="bad">▼14.8pt</span>）、量も▼29%。実施LTは2.6日と短いので「待たせすぎ」ではない。前日・当日リマインドの実施有無、予約枠の時間帯、担当割当（同PJ担当の実施率）を順に確認し、あわせて失注理由タグの内訳を8月分で集計する。<br>
+<span class="note">効果測定：<span class="b bp">【予定日】</span>のキャンセル率と成約率（PJ別）を週次で。まずキャンセル率を前月並みの30%台へ、成約率を20%台へ戻すことを当面の目標に。</span></p>
+</div>
+<div class="card">
+<p><span class="pri">優先度2</span><b>ミニフランチャイズ本部構築プログラムの提案・クロージング見直し（2ヶ月連続）</b><br>
+実施率86.4%＝全PJ最高なのに成約率3.9%（実施51件で成約2件）。成約LT 15.0日は全PJ最長で、<b>「その場で決まらず持ち帰りになっている」</b>ことを示す。価格提示のタイミング、決裁者の同席有無、次アクションの設定を面談録画で点検する。前月も13.1%と低く、2ヶ月連続の最重要課題。<br>
+<span class="note">効果測定：<span class="b bp">【予定日】</span>成約率（PJ別）と成約LT。当面は成約率13%（前月水準）への復帰と、成約LTの1桁日数化。</span></p>
+</div>
+<div class="card">
+<p><span class="pri">優先度3</span><b>加藤 建志・加藤 寿理・植津 陽香の同席レビュー（今週中）</b><br>
+加藤 建志（実施76件＝全体最多・3ヶ月連続低下で15.8%）、加藤 寿理（実施31件・<span class="bad">▼25.2pt</span>）、植津 陽香（実施19件・<span class="bad">▼28.2pt</span>）。3名で今月の実施の約22%を占めるため、ここだけで全体成約率を数pt動かせます。いずれも実施率は80%前後で「会えている」ので、論点はクロージングに限定できます。<br>
+<span class="note">効果測定：<span class="b br">【結果】</span>の成約率（メンバー別）を翌週・翌月同日で比較。母数15件以上が貯まってから判定。</span></p>
+</div>
+<div class="card">
+<p><span class="pri">優先度4</span><b>Digital Creators Academy のキャンセル対策（成約率は既に良い）</b><br>
+キャンセル率41.7%で予約の4割超が流れる一方、成約率は36.7%（前月30.1%）と<b>全PJ上位</b>。つまり<b>会えさえすれば決まる</b>ので、実施率を前月並みの63%に戻すだけで成約が数件増えます。打ち手はリマインドと枠設計に限定。<br>
+<span class="note">効果測定：<span class="b bp">【予定日】</span>の実施率・キャンセル率（PJ別）を週次で。</span></p>
+</div>
+<div class="card">
+<p><span class="pri">優先度5</span><b>好事例の横展開（角 忠憲・澤畠 英里・上原 大祐・山本 菜摘）</b><br>
+角 忠憲は3ヶ月連続上昇で38.4%（実施73件）、澤畠 英里は初月から40.5%（実施37件）、山本 菜摘も18.8%→22.2%→38.9%と伸長。あわせて量が+52%と伸びた Graphic Artist Guild の集客・案内文も含め、何が効いたのかを言語化して優先度3の3名へ直接当てる。<br>
+<span class="note">効果測定：低位メンバーの<span class="b br">【結果】</span>成約率が翌月同日比で改善するか。</span></p>
+</div>
+<div class="card">
+<p><span class="pri">優先度6</span><b>ライバーマネジメントスクール・M.F.U のLT短縮</b><br>
+この2PJだけは「LTが長い×実施率が低い」象限にあり（5.0日/65.4%、4.7日/61.1%）、<b>申込から面談までを詰めることが直接効く</b>数少ないケース。予約枠の追加と前倒し提案を試す。<br>
+<span class="note">効果測定：<span class="b br">【結果】</span>の実施LTと<span class="b bp">【予定日】</span>の実施率（PJ別）をセットで。</span></p>
+</div>
+<div class="card">
+<p><span class="pri">参考</span><b>角 忠憲の実施率低下（79.8%→68.2%）の確認</b><br>
+予約107件＝全体最多を担当しており、この11.6pt低下だけで全体実施率を約1.5pt押し下げています。成約率は上がっているので、<b>担当件数の増加に対してリマインドが追いついていない</b>可能性を確認する。<br>
+<span class="note">効果測定：<span class="b bp">【予定日】</span>の実施率（メンバー別）。</span></p>
+</div>
+
+<h2>10. 注記</h2>
+<ul class="note">
+<li><b>締め日：</b>率のヘッドラインは 8/1–8/20（データ基準日 8/23 の3日手前）で確定。件数・ファネルは 2026/8/1–8/22。</li>
+<li><b>保留：</b>2026/8/1–8/22フルでは予約済み・未実施・未キャンセルが 1件、<span class="b ba">【申込日】</span>では 91件が分母に残ります（申込日ベースは直近申込がまだ予約前のため実施率が 63.1% と低く出ます。これは異常ではありません）。</li>
+<li><b>成約LT遅れ：</b><span class="b bp">【予定日】</span>の成約LTは打ち切りバイアスで短く出るため、LT比較は<span class="b br">【結果】</span>を使用。</li>
+<li><b>母数：</b>予約・実施が10件未満のPJ、実施15件未満のメンバーは率で評価していません。</li>
+<li><b>データ品質：</b>本レポートの元データは 2026/8/23 に全25口座を再取得し、全数監査（列構成・行数・別口座混入・スプシ読み戻し）と日付ロジック15ルール検証を実施済み。<b>日付の逆転・欠損エラーは0件</b>です（全項目が空の登録2件のみ既知・修正不要と確認済み）。</li>
+<li><b>停止・異常PJ：</b>申込が0化したPJは今期間にありません。AI Agent BUILD・Coオンラインプロモーションは新規稼働のため率の判定対象外。</li>
+</ul>
+
+<a class="gl" href="./guide.html">📖 レポートの読み方ガイド（チーム共有用・意識しているポイント8項目）</a>
+
+<footer>
+集計元：スプレッドシート「【CS】CSVインポートシート」→ GAS集計（snapshot／predCohort／applyCohort）。<br>
+データ基準日 2026/8/23（生成 2026-08-23 JST）｜対象期間 2026/8/1–8/22（率の確定値は 8/1–8/20 で締め）｜粒度 プロジェクト単位 16PJ（スプシ25タブを束ねたもの）｜先週比 7/25–8/15・先月比 7/1–7/22（いずれも同日数）。<br>
+実施率＝実施÷予約、キャンセル率＝キャンセル÷予約、成約率＝成約÷実施。基準をまたいだ割り算は行っていません。
+</footer>
+</div>
